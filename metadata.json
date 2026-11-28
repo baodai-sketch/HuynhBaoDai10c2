@@ -1,0 +1,6 @@
+{
+  "name": "Bảng Tuần Hoàn Hóa Học Thông Minh",
+  "description": "Website Bảng Tuần Hoàn 118 nguyên tố hóa học chuẩn IUPAC tích hợp tra cứu chính xác, trực quan hóa 6 chế độ tính chất và phân tích quy luật tuần hoàn Hóa học lớp 10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
